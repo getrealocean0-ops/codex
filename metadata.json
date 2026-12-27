@@ -1,0 +1,6 @@
+{
+  "name": "Neoncodex",
+  "description": "A minimal dark AI workspace for coding and daily life tasks, made by Hassan Raza.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
